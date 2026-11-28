@@ -1,0 +1,3 @@
+LC 6.13.2: modular event-driven conversion. Six native idle gates with fail-open phase resets, four-turn recovery audits, protected host-projection consumers, batched history trimming, indexed actor progression. Optional dirty-trigger reconciliation; active claim reconciliation remains immediate by default. 1814 -> 1766 scripted executions over 12 mock turns.
+
+Both candidates add two native-only reset triggers and no recurring scripts. Existing smoke and quest-queue tests plus 19 targeted event-driven assertions pass across the two cores. Phase snapshot means late work may wait until the next eligible phase; periodic audits recover unannounced changes. No live Studio import or execution-budget validation yet. Draft review candidate; main unchanged.
